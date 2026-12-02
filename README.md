@@ -1,4 +1,4 @@
-# Deforestation detection, Rondônia (Sentinel-2, 2021 vs 2025)
+# Deforestation Detection: Rondônia, Sentinel-2 dNBR vs U-Net (2021 vs 2025)
 
 The pipeline detects newly cleared forest from free Sentinel-2 L2A imagery (Microsoft Planetary Computer). It has two detectors: a spectral dNBR baseline, and a U-Net forest segmenter whose two-date difference gives change. Both are checked against INPE DETER alerts and shown on an interactive map.
 
